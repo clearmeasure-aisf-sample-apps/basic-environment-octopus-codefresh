@@ -183,3 +183,7 @@ TF_VALIDATE=true pwsh scripts/checks/validate-all.ps1 terraform   # fmt, validat
 ```
 
 Tools: PowerShell 7.4 or later with PSScriptAnalyzer, git, yamllint, kustomize, kubeconform, terraform, gitleaks, the .NET 10 SDK, Java 11 or later for PlantUML, and a Mermaid parser. The `platform/ci-dotnet` image carries all of them but the Mermaid parser. Change a name in `contracts/platform-contracts.yaml` only in the same pull request that changes design §7.0.
+
+## Commit authorship
+
+Copyright law requires a human author, so commit authorship records the person who made the commit. Install the hooks with `pre-commit install`.
